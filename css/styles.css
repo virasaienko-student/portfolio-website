@@ -1,3 +1,7 @@
+:root{
+    --ink: #111111;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -10,7 +14,7 @@ body{
     min-height: 100vh;
     font-family: "Roboto Mono", monospace;
     font-size: 16px;
-    color: #111111;
+    color: var(--ink);
     background: white;
     display: flex;
     flex-direction: column;
@@ -18,7 +22,7 @@ body{
 
 
 a {
-    color: black;
+    color: var(--ink);
     text-decoration: none;
 }
 
@@ -81,5 +85,5 @@ a:hover{
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: #111111;
+    background: var(--ink);
 }
