@@ -1,5 +1,7 @@
 :root{
     --ink: #111111;
+    --cursive: "Caveat", cursive;
+    --mono: "Roboto Mono", ui-monospace, monospace;
 }
 
 * {
@@ -86,4 +88,82 @@ a:hover{
     height: 6px;
     border-radius: 50%;
     background: var(--ink);
+}
+
+
+/* MAIN */
+
+
+main {
+    flex: 1;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 0;
+}
+
+.hello {
+    position: relative;
+    width: 40%;
+    padding-top: 60px;
+}
+
+
+.tag {
+    position: absolute;
+    top: 0;
+    left: 175px;
+    display: flex;
+    gap: 6px;
+    font-size: 13px;
+    color: #555555;
+}
+
+.tag span{
+    padding-left: 10px;
+}
+
+.tag img {
+    width: 40px;
+    height: 32px;
+}
+
+
+.hello h1 {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    font-family: var(--cursive);
+    margin: 0;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.hello p {
+    margin: 30px 0 0 0;
+    color: #555555;
+}
+
+.hi {
+    font-size: 44px;
+    width: 130px;
+    font-style: italic;
+}
+
+.name {
+    position: relative;
+    font-size: 96px;
+    font-weight: 500;
+    padding-bottom: 14px;
+}
+
+.underline-row {
+    position: absolute;
+    left: -140px;
+    bottom: 0;
+    width: 300px;
+    /* height: 8px; */
 }
