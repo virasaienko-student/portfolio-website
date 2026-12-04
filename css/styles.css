@@ -168,6 +168,17 @@ main {
     /* height: 8px; */
 }
 
+.page-head {
+    padding-top: 30px;
+}
+
+.title {
+    font-family: var(--cursive);
+    font-size: 70px;
+    font-weight: 500;
+    margin: 0;
+}
+
 
 
 /* FOOTER */
@@ -182,3 +193,39 @@ main {
     font-size: 12px;
     color: #555555;
 }
+
+
+/* ABOUT PAGE */
+
+.portrait {
+    background: #ebe9e4;
+    border: 1px solid #e0ddd6;
+}
+
+.portrait {
+    width: 50%;
+}
+
+.two-col {
+    display: flex;
+    gap: 40px;
+}
+
+
+.about h2 {
+    font-family: var(--cursive);
+    font-size: 32px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.about p {
+    margin-top: 10px;
+}
+
+
+
+
+
+
+/* COMPOSITIONS */
