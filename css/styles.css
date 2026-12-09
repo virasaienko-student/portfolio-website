@@ -127,12 +127,10 @@ a:hover{
     padding: 28px 5%;
 }
 
-.overlay.open {
-    display: block;
-}
 
 .menu-close {
     display: block;
+    width: 28px;
     margin-left: auto;
     background: none;
     color: white;
