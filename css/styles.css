@@ -14,7 +14,7 @@
 body{
     margin: 0;
     min-height: 100vh;
-    font-family: "Roboto Mono", monospace;
+    font-family:var(--mono);
     font-size: 16px;
     color: var(--ink);
     background: white;
@@ -126,14 +126,17 @@ a:hover{
     height: 100%;
     z-index: 10;
     background: #111111;
-    padding: 28px 5%;
+    padding: 0 5%;
 }
 
 
 .menu-close {
-    display: block;
-    width: 28px;
-    margin-left: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    margin: 20px 0 0 auto;
     background: none;
     color: white;
     cursor: pointer;
@@ -141,18 +144,22 @@ a:hover{
 
 .overlay ul {
     list-style: none;
+    /* width: fit-content; */
     margin: 50px 0 0 0;
-    padding-left: 20px;
+    padding-left: 40px;
+    /* text-align: left; */
 }
+
 
 .overlay li {
     margin-bottom: 28px;
+    /* margin-left: ; */
 }
 
 .overlay a {
     position: relative;
     font-family: var(--cursive);
-    font-size: 44px;
+    font-size: 7em;
     color: white;
 }
 
@@ -160,9 +167,9 @@ a:hover{
     content: "";
     position: absolute;
     left: -22px;
-    top: 22px;
-    width: 9px;
-    height: 9px;
+    top: 60px;
+    width: 20px;
+    height: 20px;
     border-radius: 50%;
     background: white;
 }
@@ -194,9 +201,13 @@ main {
     padding: 80px 0;
 }
 
+.hero > img {
+    width: 70%;
+}
+
 .hello {
     position: relative;
-    width: 40%;
+    width: 50%;
     padding-top: 60px;
 }
 
@@ -213,6 +224,7 @@ main {
 
 .tag span{
     padding-left: 10px;
+    width: 100px;
 }
 
 .tag img {
@@ -381,10 +393,6 @@ main {
 
 
 
-
-
-
-
 /* FOR TABLET */
 @media (max-width: 1000px){
 
@@ -410,7 +418,8 @@ main {
         font-size: 80px;
     }
 
-    .hero img {
+    .hero > img {
+        padding-top: 30px;
         width: 100%;
     }
 
@@ -418,8 +427,32 @@ main {
         display: block;
     }
 
+    .hero {
+        align-items: center;
+    }
+
+
+    .hello {
+        width: 100%;
+        padding-top: 0;
+        text-align: center;
+        margin-top: 30px;
+    }
+
+    .tag {
+        position: static;
+        justify-content: center;
+        margin-bottom: 10px;
+        margin-left: 20em;
+        margin-bottom: 10px;
+    }
+
+    .tag span {
+        width: 100px
+    }
+
     .hello h1 {
-        width: 100;
+        justify-content: center;
     }
 
     /* .tag span {
@@ -439,6 +472,10 @@ main {
     .comps {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    .underline-row {
+        width: 279px;
+    }
     
 }
 
@@ -448,9 +485,6 @@ main {
 /* FOR MOBILE */
 
 @media (max-width: 720px){
-    .hi {
-        font-size: 34px;
-    }
 
     .name {
         font-size: 62px;
@@ -462,6 +496,34 @@ main {
 
     .comps {
         grid-template-columns: 1fr;
+    }
+
+    .portrait{
+        width: 100%;
+    }
+
+
+    .two-col {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 24px 0 56px 0;
+    }
+
+    .underline-row {
+        width: 200px;
+        left: -90px;
+    }
+
+
+
+    .overlay a {
+        font-size: 5em;
+    }
+
+    .overlay a[aria-current="page"]::before{
+        top: 40px;
+        width: 17px;
+        height: 17px;
     }
 
 }
