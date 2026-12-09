@@ -207,12 +207,18 @@ main {
     flex: 1;
 }
 
+.home-main {
+    display: flex;
+    align-items: center;
+}
+
 .hero {
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 20px;
-    padding: 80px 0;
+    padding: 40px 0;
 }
 
 .hero > img {
@@ -265,6 +271,46 @@ main {
 .hello p {
     margin: 30px 0 0 0;
     color: #555555;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    border: 2px solid var(--ink);
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn:hover {
+    font-weight: 700;
+}
+
+.btn-primary {
+    background: var(--ink);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: white;
+    color: var(--ink);
+}
+
+.btn-secondary {
+    background: white;
+    color: var(--ink);
+}
+
+.btn-secondary:hover {
+    background: var(--ink);
+    color: white;
 }
 
 .hi {
@@ -396,6 +442,7 @@ main {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     column-gap: 20px;
+    row-gap: 32px;
     margin-top: 30px;
 }
 
@@ -468,17 +515,17 @@ main {
 
     .hello {
         width: 100%;
-        padding-top: 0;
-        text-align: center;
-        margin-top: 30px;
+        max-width: 712px;
+        padding-top: 52px;
+        text-align: left;
+        margin-top: 20px;
     }
 
     .tag {
-        position: static;
-        justify-content: center;
-        margin-bottom: 10px;
-        margin-left: 20em;
-        margin-bottom: 10px;
+        position: absolute;
+        top: 0;
+        left: 160px;
+        margin: 0;
     }
 
     .tag span {
@@ -486,12 +533,17 @@ main {
     }
 
     .hello h1 {
-        justify-content: center;
+        justify-content: flex-start;
     }
 
-    .hello p{
-        width: 60%;
-        margin-inline: auto;
+    .hello p {
+        width: 100%;
+        margin-inline: 0;
+        text-align: left;
+    }
+
+    .hero-actions {
+        justify-content: flex-start;
     }
 
     /* .tag span {
@@ -512,6 +564,10 @@ main {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .comp:nth-child(3) {
+        grid-column: 1 / -1;
+    }
+
     .underline-row {
         width: 279px;
     }
@@ -530,7 +586,12 @@ main {
     }
 
     .tag {
-        left: 110px;
+        left: 140px;
+    }
+
+    .btn {
+        padding: 12px 16px;
+        font-size: 13px;
     }
 
     .comps {
