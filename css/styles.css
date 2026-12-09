@@ -1,3 +1,4 @@
+/* BASE & VARIABLES */
 :root{
     --ink: #111111;
     --cursive: "Caveat", cursive;
@@ -103,6 +104,7 @@ p {
     gap: 28px;
 }
 
+/* Active page dot indicator */
 .nav a[aria-current="page"] {
     position: relative;
     padding-left: 18px;
@@ -221,6 +223,7 @@ main {
     padding: 40px 0;
 }
 
+/* Crop sides while keeping center visible */
 .hero > img {
     display: block;
     width: 60%;
@@ -273,6 +276,7 @@ main {
     color: #555555;
 }
 
+/* Hero buttons */
 .hero-actions {
     display: flex;
     flex-wrap: wrap;
@@ -551,6 +555,7 @@ main {
     } */
 
 
+    /* Toggle mobile menu with CSS only */
     .overlay:target {
         opacity: 1;
         visibility: visible;
@@ -564,6 +569,7 @@ main {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    /* Span 3rd composition full width on tablet */
     .comp:nth-child(3) {
         grid-column: 1 / -1;
     }
