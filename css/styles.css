@@ -469,6 +469,11 @@ main {
         justify-content: center;
     }
 
+    .hello p{
+        width: 60%;
+        margin-inline: auto;
+    }
+
     /* .tag span {
         padding: 10px 0 0 0;
     } */
