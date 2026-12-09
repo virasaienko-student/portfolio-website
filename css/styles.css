@@ -116,7 +116,9 @@ a:hover{
 
 /* MOBILE MENU */
 .overlay {
-    display: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3, visibility 0.3;
     position: fixed;
     top: 0;
     left: 0;
@@ -384,7 +386,7 @@ main {
 
 
 /* FOR TABLET */
-@media (max-width: 900px){
+@media (max-width: 1000px){
 
     .nav {
         display: none;
@@ -426,11 +428,16 @@ main {
 
 
     .overlay:target {
-        display: block;
+        opacity: 1;
+        visibility: visible;
     }
 
     body:has(.overlay:target){
         overflow: hidden;
+    }
+
+    .comps {
+        grid-template-columns: repeat(2, 1fr);
     }
     
 }
@@ -440,7 +447,7 @@ main {
 
 /* FOR MOBILE */
 
-@media (max-width: 560px){
+@media (max-width: 720px){
     .hi {
         font-size: 34px;
     }
@@ -452,4 +459,20 @@ main {
     .tag {
         left: 110px;
     }
+
+    .comps {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* PAGES FADE IN */
+@keyframes fade-in {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+body {
+    animation: fade-in 0.5s;
 }
