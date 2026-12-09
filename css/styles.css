@@ -394,9 +394,23 @@ main {
 }
 
 
+.comp {
+    display: block;
+}
+
+.comp:hover {
+    font-weight: 400;
+}
+
 .comp img {
+    display: block;
     width: 100%;
     border: 2px solid #111111;
+    transition: opacity 0.2s;
+}
+
+.comp:hover img {
+    opacity: 0.8;
 }
 
 
