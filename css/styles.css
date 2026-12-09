@@ -435,6 +435,15 @@ main {
     /* .tag span {
         padding: 10px 0 0 0;
     } */
+
+
+    .overlay:target {
+        display: block;
+    }
+
+    body:has(.overlay.open){
+        overflow: hidden;
+    }
     
 }
 
