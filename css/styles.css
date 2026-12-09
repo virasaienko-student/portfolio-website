@@ -39,6 +39,19 @@ a:hover{
     margin: 0 auto;
 }
 
+p {
+    line-height: 1.7;
+}
+
+.links {
+    font-weight: 700;
+    border-bottom: 2px solid var(--ink);
+}
+
+.links:hover {
+    background-color: var(--ink);
+    color: white;
+}
 
 
 
@@ -325,8 +338,9 @@ main {
 /* ABOUT PAGE */
 
 .portrait {
-    background: #ebe9e4;
-    border: 1px solid #e0ddd6;
+    /* background: #ebe9e4; */
+    /* border: 1px solid #e0ddd6; */
+    object-fit: contain;
     width: 50%;
 }
 
@@ -501,6 +515,7 @@ main {
     .portrait{
         width: 100%;
     }
+    
 
 
     .two-col {
